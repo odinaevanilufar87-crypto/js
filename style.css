@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+.root {
+  max-width: 1440px;
+  margin: 0;
+}
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 60px;
+}
+.lorem {
+  font-size: 24px;
+  line-height: 1.6;
+  color: gray;
+  padding-left: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.hr {
+  margin-bottom: 150px;
+}
+.btn {
+  border: 0;
+  background-color: transparent;
+}
+.kok {
+  background-color: black;
+}
+.lp {
+  color: white;
+}
+.lo {
+  background-color: black;
+  color: white;
+}
